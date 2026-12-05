@@ -12,3 +12,5 @@ kola
 traubi
 sprite
 Chilli
+szalveta
+
